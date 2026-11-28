@@ -1,8 +1,8 @@
 # 🗳️ zk-voting
 
-[Demo](#demo) · [How it works](#how-it-works) · [Technologies](#technologies) · [Threat model](#threat-model) ·
-[Limitations](#limitations) · [Quick start](#quick-start-mock-mode-no-real-fhe-needed) ·
-[Local CLI](#local-cli-walkthrough) · [Sepolia](#sepolia-real-fhe-via-the-zama-coprocessor) · [License](#license)
+<p align="center">
+  <a href="#demo">Demo</a> · <a href="#how-it-works">How it works</a> · <a href="#technologies">Technologies</a> · <a href="#threat-model">Threat model</a> · <a href="#limitations">Limitations</a> · <a href="#quick-start-mock-mode-no-real-fhe-needed">Quick start</a> · <a href="#local-cli-walkthrough">Local CLI</a> · <a href="#sepolia-real-fhe-via-the-zama-coprocessor">Sepolia</a> · <a href="#license">License</a>
+</p>
 
 A yes/no vote where nobody learns **how** anyone voted or **which** registered voter cast a ballot, built from three
 privacy techniques that each solve one part of the problem:
